@@ -1,6 +1,6 @@
-public class StarPatternTwo {
+// public class StarPatternTwo {
 
 
-    for(int i = 3; i)
+//     for(int i = 3; i)
     
-}
+// }
